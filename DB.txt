@@ -1,0 +1,60 @@
+
+CREATE DATABASE GadgetHubDB;
+
+USE GadgetHubDB;
+--- Table: ClientUsers
+CREATE TABLE [dbo].[ClientUsers] (
+    [Id] INT IDENTITY(1,1) PRIMARY KEY,
+    [Username] NVARCHAR(100) NOT NULL,
+    [PasswordHash] NVARCHAR(255) NOT NULL,
+    [CreatedAt] DATETIME NOT NULL DEFAULT GETDATE()
+);
+
+-- Table: DistributorQuotations
+CREATE TABLE [dbo].[DistributorQuotations] (
+    [Id] INT IDENTITY(1,1) PRIMARY KEY,
+    [OrderId] INT NOT NULL,
+    [DistributorName] NVARCHAR(150) NOT NULL,
+    [PricePerUnit] DECIMAL(18,2) NOT NULL,
+    [DeliveryDays] INT NOT NULL,
+    [SubmittedAt] DATETIME NOT NULL DEFAULT GETDATE(),
+    FOREIGN KEY ([OrderId]) REFERENCES [dbo].[Orders]([Id])
+);
+
+-- Table: Orders
+CREATE TABLE [dbo].[Orders] (
+    [Id] INT IDENTITY(1,1) PRIMARY KEY,
+    [ProductId] INT NOT NULL,
+    [Quantity] INT NOT NULL,
+    [Status] NVARCHAR(50) NOT NULL DEFAULT 'Awaiting Approval',
+    [CreatedAt] DATETIME NOT NULL DEFAULT GETDATE(),
+    [DistributorName] NVARCHAR(150) NULL,
+    [ConfirmedPrice] DECIMAL(18,2) NULL,
+    [ConfirmedDeliveryDays] INT NULL,
+    [QuotationCount] INT NOT NULL DEFAULT 0,
+    [UserId] INT NOT NULL,
+    [OrderId] INT NULL,
+    FOREIGN KEY ([ProductId]) REFERENCES [dbo].[Products]([ProductId]),
+    FOREIGN KEY ([UserId]) REFERENCES [dbo].[ClientUsers]([Id])
+);
+
+-- Table: Products
+CREATE TABLE [dbo].[Products] (
+    [ProductId] INT IDENTITY(1,1) PRIMARY KEY,
+    [Name] NVARCHAR(150) NOT NULL,
+    [Description] NVARCHAR(MAX) NULL,
+    [ImageUrl] NVARCHAR(MAX) NULL,
+    [Category] NVARCHAR(100) NULL
+);
+
+INSERT INTO [dbo].[Products] ([ProductId], [Name], [Description], [ImageUrl], [Category])
+VALUES
+(20, 'Cordless Vacuum Cleaner', 'Lightweight cordless vacuum with HEPA filter and detachable battery', 'https://i0.wp.com/xclusive.lk/wp-content/uploads/xiaomi_vacuum_wireless_cleaner_g20_max_180aw_25000pa_bhr8827hk_-_black.webp?w=700&ssl=1', 'Home Appliances'),
+
+(21, 'Air Fryer', '5.5L digital air fryer with temperature control and recipe presets', 'https://images-cdn.ubuy.co.in/633aa12c88fe22587b1b3206-ninja-af101-air-fryer-that-crisps.jpg', 'Home Appliances'),
+
+(22, 'Wireless Security Camera', '1080p outdoor camera with motion detection and night vision', 'https://media.currys.biz/i/currysprod/10247699?$l-large$&fmt=auto', 'Electronics'),
+
+(23, 'Smartwatch', 'Water-resistant smartwatch with fitness tracking and heart rate monitor', 'https://us.amazfit.com/cdn/shop/files/Pamir_45_b21d2a6c-d7bf-4d0f-9cd8-99fdd5de9731.png?v=1742891101&width=713', 'Electronics'),
+
+(25, 'LED Desk Lamp', 'Touch-control LED desk lamp with adjustable brightness and color modes', 'https://fernhoward.com/wp-content/uploads/2021/09/website_LED-e1632218696657.png', 'Home & Garden');

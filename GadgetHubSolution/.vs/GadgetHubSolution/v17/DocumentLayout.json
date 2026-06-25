@@ -1,0 +1,686 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\SOC_Vishwa\\GadgetHubSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B4E8F6-174D-4924-9E2D-7A5525858B86}|..\\GadgetHubClientAPP\\GadgetHubClientAPP.csproj|f:\\soc_vishwa\\gadgethubclientapp\\clientregister.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B4E8F6-174D-4924-9E2D-7A5525858B86}|..\\GadgetHubClientAPP\\GadgetHubClientAPP.csproj|f:\\soc_vishwa\\gadgethubclientapp\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B4E8F6-174D-4924-9E2D-7A5525858B86}|..\\GadgetHubClientAPP\\GadgetHubClientAPP.csproj|f:\\soc_vishwa\\gadgethubclientapp\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|f:\\soc_vishwa\\gadgethubsolution\\controllers\\quotationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|solutionrelative:controllers\\quotationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|F:\\SOC_Vishwa\\GadgetHubSolution\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|F:\\SOC_Vishwa\\GadgetHubSolution\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|F:\\SOC_Vishwa\\GadgetHubSolution\\models\\gadgethubcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|solutionrelative:models\\gadgethubcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|F:\\SOC_Vishwa\\GadgetHubSolution\\models\\distributorquotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|solutionrelative:models\\distributorquotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B4E8F6-174D-4924-9E2D-7A5525858B86}|..\\GadgetHubClientAPP\\GadgetHubClientAPP.csproj|f:\\soc_vishwa\\gadgethubclientapp\\distributorlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Ammra\\GadgetHubClientAPP\\AdminDashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|F:\\SOC_Vishwa\\GadgetHubSolution\\models\\quotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|solutionrelative:models\\quotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|F:\\SOC_Vishwa\\GadgetHubSolution\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|F:\\SOC_Vishwa\\GadgetHubSolution\\models\\distributor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|solutionrelative:models\\distributor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|F:\\SOC_Vishwa\\GadgetHubSolution\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Sewmini\\GadgetHubClientAPP\\ClientLogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Sewmini\\GadgetHubClientAPP\\Default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Ruwani\\GadgetHubClientAPP\\Default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Ruwani\\GadgetHubClientAPP\\Default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|F:\\SOC_Vishwa\\GadgetHubSolution\\models\\orderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|solutionrelative:models\\orderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|F:\\SOC_Vishwa\\GadgetHubSolution\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|solutionrelative:models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\ClientRegister.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|F:\\SOC_Vishwa\\GadgetHubSolution\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|F:\\SOC_Vishwa\\GadgetHubSolution\\models\\distributoruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870250A-19C2-48FF-8A59-55303F8E51CA}|GadgetHubAPI.csproj|solutionrelative:models\\distributoruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\Default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\ClientLogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\AdminDashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\DistributorDashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\DistributorLogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\Default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\ClientLogin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\ClientRegister.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\DistributorDashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\DistributorLogin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\AdminDashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Ruwani\\GadgetHubClientAPP\\ClientRegister.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Ruwani\\GadgetHubClientAPP\\ClientLogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Sewmini\\GadgetHubClientAPP\\AdminDashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Sewmini\\GadgetHubClientAPP\\DistributorDashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Sewmini\\GadgetHubClientAPP\\DistributorLogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Ammra\\GadgetHubClientAPP\\Default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Ammra\\GadgetHubClientAPP\\DistributorDashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Ammra\\GadgetHubClientAPP\\DistributorLogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Ammra\\GadgetHubClientAPP\\ClientLogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\SOC_Ammra\\GadgetHubClientAPP\\ClientRegister.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientRegister.aspx",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubClientAPP\\ClientRegister.aspx",
+              "RelativeDocumentMoniker": "..\\GadgetHubClientAPP\\ClientRegister.aspx",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubClientAPP\\ClientRegister.aspx",
+              "RelativeToolTip": "..\\GadgetHubClientAPP\\ClientRegister.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-11T16:20:15.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "About.aspx",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubClientAPP\\About.aspx",
+              "RelativeDocumentMoniker": "..\\GadgetHubClientAPP\\About.aspx",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubClientAPP\\About.aspx",
+              "RelativeToolTip": "..\\GadgetHubClientAPP\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-11T15:46:40.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:33:05.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuotationController.cs",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubSolution\\Controllers\\QuotationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\QuotationController.cs",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubSolution\\Controllers\\QuotationController.cs",
+              "RelativeToolTip": "Controllers\\QuotationController.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAuwO4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T17:17:49.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminDashboard.aspx",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubClientAPP\\AdminDashboard.aspx",
+              "RelativeDocumentMoniker": "..\\GadgetHubClientAPP\\AdminDashboard.aspx",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubClientAPP\\AdminDashboard.aspx",
+              "RelativeToolTip": "..\\GadgetHubClientAPP\\AdminDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-11T15:42:52.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DistributorQuotation.cs",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\DistributorQuotation.cs",
+              "RelativeDocumentMoniker": "Models\\DistributorQuotation.cs",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\DistributorQuotation.cs",
+              "RelativeToolTip": "Models\\DistributorQuotation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T17:35:00.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GadgetHubContext.cs",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\GadgetHubContext.cs",
+              "RelativeDocumentMoniker": "Models\\GadgetHubContext.cs",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\GadgetHubContext.cs",
+              "RelativeToolTip": "Models\\GadgetHubContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T17:35:07.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T17:36:06.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ClientLogin.aspx",
+              "DocumentMoniker": "F:\\SOC_Ammra\\GadgetHubClientAPP\\ClientLogin.aspx",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Ammra\\GadgetHubClientAPP\\ClientLogin.aspx",
+              "ToolTip": "F:\\SOC_Ammra\\GadgetHubClientAPP\\ClientLogin.aspx",
+              "RelativeToolTip": "..\\..\\SOC_Ammra\\GadgetHubClientAPP\\ClientLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-10T04:52:04.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DistributorLogin.aspx",
+              "DocumentMoniker": "F:\\SOC_Ammra\\GadgetHubClientAPP\\DistributorLogin.aspx",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Ammra\\GadgetHubClientAPP\\DistributorLogin.aspx",
+              "ToolTip": "F:\\SOC_Ammra\\GadgetHubClientAPP\\DistributorLogin.aspx",
+              "RelativeToolTip": "..\\..\\SOC_Ammra\\GadgetHubClientAPP\\DistributorLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-10T05:37:20.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DistributorLogin.aspx",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubClientAPP\\DistributorLogin.aspx",
+              "RelativeDocumentMoniker": "..\\GadgetHubClientAPP\\DistributorLogin.aspx",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubClientAPP\\DistributorLogin.aspx",
+              "RelativeToolTip": "..\\GadgetHubClientAPP\\DistributorLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-11T16:20:14.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DistributorDashboard.aspx",
+              "DocumentMoniker": "F:\\SOC_Ammra\\GadgetHubClientAPP\\DistributorDashboard.aspx",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Ammra\\GadgetHubClientAPP\\DistributorDashboard.aspx",
+              "ToolTip": "F:\\SOC_Ammra\\GadgetHubClientAPP\\DistributorDashboard.aspx",
+              "RelativeToolTip": "..\\..\\SOC_Ammra\\GadgetHubClientAPP\\DistributorDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-10T05:39:08.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "F:\\SOC_Ammra\\GadgetHubClientAPP\\Default.aspx",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Ammra\\GadgetHubClientAPP\\Default.aspx",
+              "ToolTip": "F:\\SOC_Ammra\\GadgetHubClientAPP\\Default.aspx",
+              "RelativeToolTip": "..\\..\\SOC_Ammra\\GadgetHubClientAPP\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-10T05:17:37.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminDashboard.aspx",
+              "DocumentMoniker": "F:\\SOC_Ammra\\GadgetHubClientAPP\\AdminDashboard.aspx",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Ammra\\GadgetHubClientAPP\\AdminDashboard.aspx",
+              "ToolTip": "F:\\SOC_Ammra\\GadgetHubClientAPP\\AdminDashboard.aspx",
+              "RelativeToolTip": "..\\..\\SOC_Ammra\\GadgetHubClientAPP\\AdminDashboard.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-10T04:55:23.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ClientRegister.aspx",
+              "DocumentMoniker": "F:\\SOC_Ammra\\GadgetHubClientAPP\\ClientRegister.aspx",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Ammra\\GadgetHubClientAPP\\ClientRegister.aspx",
+              "ToolTip": "F:\\SOC_Ammra\\GadgetHubClientAPP\\ClientRegister.aspx",
+              "RelativeToolTip": "..\\..\\SOC_Ammra\\GadgetHubClientAPP\\ClientRegister.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-10T05:15:17.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Quotation.cs",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\Quotation.cs",
+              "RelativeDocumentMoniker": "Models\\Quotation.cs",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\Quotation.cs",
+              "RelativeToolTip": "Models\\Quotation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:33:07.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:32:20.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Distributor.cs",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\Distributor.cs",
+              "RelativeDocumentMoniker": "Models\\Distributor.cs",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\Distributor.cs",
+              "RelativeToolTip": "Models\\Distributor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:32:18.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubSolution\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubSolution\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T08:36:47.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ClientLogin.aspx",
+              "DocumentMoniker": "F:\\SOC_Sewmini\\GadgetHubClientAPP\\ClientLogin.aspx",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Sewmini\\GadgetHubClientAPP\\ClientLogin.aspx",
+              "ToolTip": "F:\\SOC_Sewmini\\GadgetHubClientAPP\\ClientLogin.aspx",
+              "RelativeToolTip": "..\\..\\SOC_Sewmini\\GadgetHubClientAPP\\ClientLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-08T17:01:22.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AdminDashboard.aspx",
+              "DocumentMoniker": "F:\\SOC_Sewmini\\GadgetHubClientAPP\\AdminDashboard.aspx",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Sewmini\\GadgetHubClientAPP\\AdminDashboard.aspx",
+              "ToolTip": "F:\\SOC_Sewmini\\GadgetHubClientAPP\\AdminDashboard.aspx",
+              "RelativeToolTip": "..\\..\\SOC_Sewmini\\GadgetHubClientAPP\\AdminDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-08T17:11:12.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DistributorDashboard.aspx",
+              "DocumentMoniker": "F:\\SOC_Sewmini\\GadgetHubClientAPP\\DistributorDashboard.aspx",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Sewmini\\GadgetHubClientAPP\\DistributorDashboard.aspx",
+              "ToolTip": "F:\\SOC_Sewmini\\GadgetHubClientAPP\\DistributorDashboard.aspx",
+              "RelativeToolTip": "..\\..\\SOC_Sewmini\\GadgetHubClientAPP\\DistributorDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-08T17:04:20.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DistributorLogin.aspx",
+              "DocumentMoniker": "F:\\SOC_Sewmini\\GadgetHubClientAPP\\DistributorLogin.aspx",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Sewmini\\GadgetHubClientAPP\\DistributorLogin.aspx",
+              "ToolTip": "F:\\SOC_Sewmini\\GadgetHubClientAPP\\DistributorLogin.aspx",
+              "RelativeToolTip": "..\\..\\SOC_Sewmini\\GadgetHubClientAPP\\DistributorLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-08T17:01:51.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "F:\\SOC_Sewmini\\GadgetHubClientAPP\\Default.aspx",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Sewmini\\GadgetHubClientAPP\\Default.aspx",
+              "ToolTip": "F:\\SOC_Sewmini\\GadgetHubClientAPP\\Default.aspx",
+              "RelativeToolTip": "..\\..\\SOC_Sewmini\\GadgetHubClientAPP\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-08T15:37:56.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "F:\\SOC_Ruwani\\GadgetHubClientAPP\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Ruwani\\GadgetHubClientAPP\\Default.aspx.cs",
+              "ToolTip": "F:\\SOC_Ruwani\\GadgetHubClientAPP\\Default.aspx.cs",
+              "RelativeToolTip": "..\\..\\SOC_Ruwani\\GadgetHubClientAPP\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:45:34.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "F:\\SOC_Ruwani\\GadgetHubClientAPP\\Default.aspx",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Ruwani\\GadgetHubClientAPP\\Default.aspx",
+              "ToolTip": "F:\\SOC_Ruwani\\GadgetHubClientAPP\\Default.aspx",
+              "RelativeToolTip": "..\\..\\SOC_Ruwani\\GadgetHubClientAPP\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-08T12:43:46.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ClientRegister.aspx",
+              "DocumentMoniker": "F:\\SOC_Ruwani\\GadgetHubClientAPP\\ClientRegister.aspx",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Ruwani\\GadgetHubClientAPP\\ClientRegister.aspx",
+              "ToolTip": "F:\\SOC_Ruwani\\GadgetHubClientAPP\\ClientRegister.aspx",
+              "RelativeToolTip": "..\\..\\SOC_Ruwani\\GadgetHubClientAPP\\ClientRegister.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-08T12:38:15.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ClientLogin.aspx",
+              "DocumentMoniker": "F:\\SOC_Ruwani\\GadgetHubClientAPP\\ClientLogin.aspx",
+              "RelativeDocumentMoniker": "..\\..\\SOC_Ruwani\\GadgetHubClientAPP\\ClientLogin.aspx",
+              "ToolTip": "F:\\SOC_Ruwani\\GadgetHubClientAPP\\ClientLogin.aspx",
+              "RelativeToolTip": "..\\..\\SOC_Ruwani\\GadgetHubClientAPP\\ClientLogin.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-08T12:34:51.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderRequest.cs",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\OrderRequest.cs",
+              "RelativeDocumentMoniker": "Models\\OrderRequest.cs",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\OrderRequest.cs",
+              "RelativeToolTip": "Models\\OrderRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:32:59.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ClientRegister.aspx",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\ClientRegister.aspx",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\ClientRegister.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-07T06:09:06.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DistributorDashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\DistributorDashboard.aspx",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\DistributorDashboard.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-20T17:22:20.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "Models\\OrderDetail.cs",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "Models\\OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T17:36:05.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AdminDashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\AdminDashboard.aspx",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\AdminDashboard.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-21T08:26:22.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ClientLogin.aspx",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\ClientLogin.aspx",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\ClientLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-20T17:22:56.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\Default.aspx",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\Default.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-06T08:59:25.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Web.config",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubSolution\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubSolution\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-07T18:59:32.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DistributorLogin.aspx",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\DistributorLogin.aspx",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\DistributorLogin.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-06T08:35:08.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\Default.aspx.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAgwGQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T03:48:39.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ClientLogin.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\ClientLogin.aspx.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\ClientLogin.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T17:23:10.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\Web.config",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-07T19:01:08.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ClientRegister.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\ClientRegister.aspx.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\ClientRegister.aspx.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwDYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T06:09:30.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DistributorDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\DistributorDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\DistributorDashboard.aspx.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAowM4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T17:22:31.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DistributorLogin.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\DistributorLogin.aspx.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\DistributorLogin.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T17:21:27.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DistributorUser.cs",
+              "DocumentMoniker": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\DistributorUser.cs",
+              "RelativeDocumentMoniker": "Models\\DistributorUser.cs",
+              "ToolTip": "F:\\SOC_Vishwa\\GadgetHubSolution\\Models\\DistributorUser.cs",
+              "RelativeToolTip": "Models\\DistributorUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T17:36:57.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AdminDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\AdminDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GadgetHubClientAPP\\AdminDashboard.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T08:27:08.446Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
